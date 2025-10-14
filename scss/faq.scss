@@ -1,0 +1,126 @@
+@use "variables.scss";
+
+.faq {
+  background-color: variables.$bg-dark;
+  color: variables.$white;
+  box-sizing: border-box;
+
+  .faq-wrapper {
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 40px;
+    box-sizing: border-box;
+  }
+
+  .faq-left {
+    flex: 1;
+    margin-top: 5px;
+    h2 {
+      margin: 0;
+      font-family: variables.$second-family;
+      font-weight: 400;
+      font-size: 32px;
+      line-height: 125%;
+      text-transform: uppercase;
+    }
+    p {
+      margin: 12px 0;
+      font-family: variables.$font-family;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 150%;
+    }
+  }
+
+  .faq-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-top: 5px;
+
+    .faq-item {
+      //box-sizing: border-box;
+      border-bottom: 1px solid variables.$white;
+      //height: 64px;
+      cursor: pointer;
+    }
+
+    .faq-question {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      &:hover {
+        color: variables.$red;
+        transition: all 0.3s ease;
+        .faq-plus {
+          color: variables.$red;
+          transition: all 0.3s ease;
+        }
+      }
+      .faq-minus {
+        display: none;
+      }
+    }
+    .faq-answer {
+      font-family: variables.$font-family;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 150%;
+      //height: 64px;
+      margin-bottom: 20px;
+    }
+    h3 {
+      font-family: variables.$second-family;
+      font-weight: 400;
+      font-size: 20px;
+      line-height: 140%;
+      text-transform: uppercase;
+      margin: 16px 0 19px;
+    }
+  }
+}
+
+.faq-item .faq-answer {
+  display: none;
+  transition: all 0.3s ease;
+}
+
+.faq-item.active .faq-answer {
+  display: block;
+}
+
+.faq-plus {
+  display: block;
+}
+
+.faq-minus {
+  display: none;
+}
+
+.faq-item.active .faq-plus {
+  display: none;
+}
+
+.faq-item.active .faq-minus {
+  display: block;
+}
+
+@media (max-width: 769px) {
+  .faq-left {
+    display: none;
+  }
+  .faq {
+    flex-direction: column;
+    gap: 25px;
+  }
+}
+
+@media (max-width: 380px) {
+  .faq-left {
+    display: none;
+  }
+}

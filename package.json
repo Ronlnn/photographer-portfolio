@@ -1,0 +1,14 @@
+{
+  "name": "Portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio",
+  "scripts": {
+    "build-css": "sass sass/main.scss css/main.css --style compressed",
+    "watch-css": "sass --watch scss/main.scss:css/main.css",
+	"build": "npm run build-css",
+	"dev": "npm run watch-css"
+  },
+  "devDependencies": {
+    "sass": "^1.93.2"
+  }
+}

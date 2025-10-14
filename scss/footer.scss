@@ -1,0 +1,167 @@
+@use "variables.scss";
+
+footer {
+  background-color: variables.$white;
+  padding-top: 20px;
+
+  h3 {
+    font-family: variables.$second-family;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 140%;
+    text-transform: uppercase;
+    text-align: center;
+    color: variables.$bg-dark;
+  }
+
+  .booking {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    //padding-bottom: 20px;
+    margin-bottom: 20px;
+  }
+
+  input {
+    border: 1px solid variables.$bg-dark;
+    padding: 18px 12px;
+    flex: 1;
+    height: 60px;
+    max-width: 380px;
+    box-sizing: border-box;
+    cursor: pointer;
+
+    &::placeholder {
+      font-family: variables.$second-family;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 150%;
+      text-transform: uppercase;
+      color: #989898;
+    }
+
+    &:hover {
+      border: 1px solid variables.$red;
+      transition: all 0.3s ease;
+    }
+  }
+  .tel {
+    border: 1px solid variables.$bg-dark;
+    padding: 18px 12px;
+    flex: 1;
+    height: 60px;
+    max-width: 380px;
+    box-sizing: border-box;
+
+    &::placeholder {
+      font-family: variables.$second-family;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 150%;
+      text-transform: uppercase;
+      color: #222;
+    }
+    &:hover {
+      border: 1px solid variables.$red;
+      transition: all 0.3s ease;
+    }
+  }
+  .booking-button {
+    padding: 0px 20px;
+    width: 200px;
+    height: 60px;
+    min-width: 200px;
+    background-color: variables.$bg-dark;
+    color: variables.$white;
+    font-family: variables.$second-family;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    text-transform: uppercase;
+    text-align: center;
+    cursor: pointer;
+
+    &:hover {
+      border: 1px solid variables.$red;
+      transition: all 0.3s ease;
+      background-color: variables.$red;
+      color: variables.$bg-dark;
+    }
+  }
+
+  .social {
+    background-color: variables.$bg-dark;
+    padding-bottom: 20px;
+    padding-top: 20px;
+  }
+  ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+  }
+  li {
+    font-family: variables.$second-family;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    text-transform: uppercase;
+    text-align: center;
+    color: variables.$white;
+    list-style-type: none;
+    margin: 20px 0px;
+    cursor: pointer;
+  }
+  a {
+    text-decoration: none;
+    color: variables.$white;
+    margin: 18px 20px;
+  }
+}
+
+@media (max-width: 1000px) {
+  footer {
+    .booking {
+      padding: 0 20px;
+    }
+  }
+}
+
+@media (max-width: 769px) {
+  footer {
+    .booking {
+      padding: 0 20px;
+      width: 90%;
+    }
+	li{
+		margin-top: 18px;
+	}
+
+
+  }
+}
+
+@media (max-width: 381px) {
+  footer {
+    .booking{
+      flex-direction: column;
+    }
+    .booking-button {
+      width: 340px;
+    }
+    .social {
+      ul {
+        flex-direction: column;
+      }
+      li {
+        margin-top: 15px;
+      }
+    }
+  }
+}

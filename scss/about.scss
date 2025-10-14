@@ -1,0 +1,90 @@
+@use "variables.scss";
+
+.about {
+  overflow-x: hidden;
+  background-color: variables.$white;
+  max-width: 1440px;
+  margin: auto;
+  display: flex;
+  flex-direction: row;
+  padding: 60px 20px 60px 20px;
+  gap: 40px;
+
+
+  h2 {
+    font-family: variables.$second-family;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 125%;
+    text-transform: uppercase;
+    color: variables.$bg-dark;
+    margin-top: 35px;
+    margin-bottom: 12px;
+  }
+
+  .about-text-1 {
+    font-family: variables.$font-family;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: variables.$bg-dark;
+  }
+  .about-text-2 {
+    font-family: variables.$font-family;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: variables.$bg-dark;
+    margin-bottom: 40px;
+  }
+  .about-text-3 {
+    font-family: variables.$font-family;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: variables.$bg-dark;
+    margin-top: 35px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .about {
+    flex-direction: column;
+
+    img {
+      width: 100%;
+    }
+    .about-text-3 {
+      margin-top: 0;
+    }
+    .about-container-3 {
+      img {
+        display: none;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .about {
+    flex-direction: column;
+
+    img {
+      width: 100%;
+    }
+    .about-text-3 {
+      margin-top: 0;
+    }
+    .about-container-3 {
+      img {
+        display: none;
+      }
+    }
+  }
+}
+
+@media (max-width: 380px) {
+  .about {
+    padding-bottom: 50px;
+  }
+}
